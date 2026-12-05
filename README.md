@@ -12,4 +12,5 @@ Software Engineer specializing in Backend development, with professional (C#) an
 
 ### :zap: Mi actividad reciente
 <!--RECENT_ACTIVITY:start-->
+1. ❗️ Opened issue [#352098](https://github.com/microsoft/vscode/issues/352098) in [microsoft/vscode](https://github.com/microsoft/vscode)<br>
 <!--RECENT_ACTIVITY:end-->
